@@ -2,7 +2,7 @@
 
 **Engineering Manager, Plivo CX** · 9+ years shipping
 
-I lead the Plivo CX team, where we ship **voice AI: speech-to-text, text-to-speech and speech-to-speech (S2S)**. I own the infra with DevOps, clear whatever is blocking the team, and build the tools that let our agents ship faster.
+I lead the Plivo CX team, where we ship **voice AI: speech-to-text, text-to-speech, ai agents**. I own the full stack, the infra with DevOps and prioritize unblocking people and AI agents, while building the tools that let our agents ship faster.
 
 ### What I work on
 - 👥 **Team**: a lean team that ships like a big one. My job is to remove whatever slows it down.
